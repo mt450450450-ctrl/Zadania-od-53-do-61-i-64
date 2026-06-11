@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+
+<html lang="pl" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Tryksza Michał zadanie 66 html</title>
+</head>
+<body>
+    <h2>
+        <ul>
+            Pseudoelement First-Line, który obejmuje formatowaniem całą
+            <br />
+            pierwszą linię.</ul>
+        </ul>
+    </h2>
+         <textarea cols="30" rows="13">p 
+    { 
+color:navy; 
+    font-size:12pt; 
+    } 
+ 
+p:first-line 
+    { 
+color:red; 
+    font-size:20pt; 
+font-weight:bold; 
+} </textarea>
+         <ul>
+             <h2>Pseudoelementy :after oraz :before.</h2>
+             <br /><h4>
+    Poza :first-letter oraz :first-line w specyfikacji umieszczono jeszcze dwa inne<br />
+    <b><h3>pseudoelementy: :after oraz :before.</b></h3> Oba elementy służą do umieszczania tekstu przed i za<br />
+    formatowanym elementem strony. Poniżej zamieszczam odpowiedni przykład.<br />
+</ul></h4><textarea cols="30" rows="15">
+p:before 
+    { 
+content:"TO SĄ ĆWICZENIA"; 
+font-size:15pt; 
+font-style:italic;    
+font-weight:bold; 
+    } 
+ 
+p:after 
+    { 
+content:"AUTOR Król Lew"; 
+    font-size:15pt; 
+font-style:italic; 
+font-weight:bold; 
+}</textarea>
+          <ul><h2>Pseudoelement :first-letter</h2><br />
+                                                  <h3>
+                                                      pozwala na formatowanie pierwszej litery w bloku tekstu.<br />
+                                                      Przykładowy arkusz spowoduje powiększenie pierwszej litery do wielkości 100 punktów i<br />
+                                                      nadanie jej koloru czerwonego.<br />
+                                                  </h3></ul>
+          <textarea cols="30" rows="12">p 
+    { 
+color:navy; 
+    font-size:30pt; 
+    } 
+ 
+p:first-letter 
+    { 
+color:red; 
+font-size:100pt; 
+    }</textarea>
+
+</body>
+</html> <!--Tryksza Michał-->

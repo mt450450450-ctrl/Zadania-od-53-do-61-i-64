@@ -1,0 +1,18 @@
+﻿* {
+    background-color: yellow; /*żółty*/
+    color: blue; /*niebieski*/
+    font-size: 36px; /*36*/
+}
+
+p.klasa_nieuniwersalna_tryksza
+{
+    font-size: 33px; /*33*/
+    color: purple /*fioletowy*/
+}
+p.uniwersalna
+{
+    font-size: 31px; /*31*/
+    color: black; /*czarny*/
+}
+}
+/* Tryksza Michał */

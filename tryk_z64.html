@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Michał Tryksza z64 </title>
+</head>
+<body>
+
+<h3>Zaokrąglenie narożników obszarów bloków np. DIV</h3>
+
+<table border="1" cellpadding="6">
+    <tr>
+        <th>Zaokrąglenie narożnika</th>
+        <th>selektor</th>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie górnego-lewego narożnika:</td>
+        <td>selektor { border-top-left-radius: zaokrąglenie }</td>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie górnego-prawego narożnika:</td>
+        <td>selektor { border-top-right-radius: zaokrąglenie }</td>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie dolnego-prawego narożnika:</td>
+        <td>selektor { border-bottom-right-radius: zaokrąglenie }</td>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie dolnego-lewego narożnika:</td>
+        <td>selektor { border-bottom-left-radius: zaokrąglenie }</td>
+    </tr>
+</table>
+
+<h3>Zastosowanie oraz uwagi</h3>
+
+<p>
+Zaokrąglone narożniki poprawiają wygląd elementów takich jak DIV, nagłówki czy akapity.
+Można podać jedną wartość (zaokrąglenie symetryczne) albo dwie wartości (poziomą i pionową).
+Element nie musi mieć obramowania, aby zaokrąglenie było widoczne – wystarczy tło.
+Jeśli promień będzie zbyt duży, tekst może wyjść poza obszar elementu.
+</p>
+
+<h3>Przykład</h3>
+
+<pre>
+border-top-right-radius: 10px
+</pre>
+
+
+<br><br>
+
+=========================================
+
+<br><br>
+
+__________ początek teorii CENTROWANIA bloku DIV ________
+
+<p>
+W definicja CSS bloku DIV należy wpisać:
+</p>
+
+<pre>
+margin-left: auto;
+margin-right: auto;
+</pre>
+
+<p>
+Dzięki temu DIV zostanie wyśrodkowany w poziomie.
+</p>
+
+
+<!-- Michał Tryksza -->
+</body>
+</html>

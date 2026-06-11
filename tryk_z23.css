@@ -1,0 +1,39 @@
+#pogrubienie_tryksza {
+    font-weight: bold;
+    font-size: 32px;
+    color: #9d5adf;
+}
+
+#pochylona_Tryksza {
+    font-style: ttalic;
+    font-size: 37pt;
+    color: #fc6b31;
+}
+
+#index_gorny_tryksza {
+    vertical-align: super;
+    font-size: 1.2cm;
+    color: #b3d42d;
+}
+
+#index_dolny_tryksza {
+    vertical-align: sub;
+    font-size: 1.9cm;
+    color: rgb(74%, 95%, 22%);
+}
+
+#mono_tryksza {
+    font-family: monospace;
+    font-size: 42px;
+    color: #2e7b6b;
+}
+
+#powiekszenie_tryksza {
+    font-size: larger;
+    color: #c64a96;
+}
+
+#pomniejszenie_tryksza {
+    font-size: smaller;
+    color: rgb(67%, 64%, 21%);
+}
